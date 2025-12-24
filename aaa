@@ -1,0 +1,6 @@
+zfs list -t snapshot|awk '/home@at/ {print $1}'|rev|tail +3|rev|awk 'NR==1{printf("'\''%s'\''%%", $0)} END{sub(".*@","@"); printf("'\''%s'\''", $0)}'
+
+zfs list -t snapshot|awk '/home@at/ {print $1}'|rev|tail +3|rev|awk 'NR==1{printf("'\''%s'\''%%", $0)} END{sub(".*@","@"); printf("'\''%s'\''", $0)}'
+
+
+a
